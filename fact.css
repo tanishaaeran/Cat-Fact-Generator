@@ -1,0 +1,276 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+
+    background:
+        radial-gradient(circle at 10% 10%, #F1B4AF 0%, transparent 35%),
+        radial-gradient(circle at 90% 90%, #BBCA6F 0%, transparent 35%),
+        #F2CFBB;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px 35px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 28px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 55px rgba(70, 75, 35, 0.12);
+}
+
+
+/* =========================
+   CAT ICON
+========================= */
+
+.cat-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+h1 {
+    color: #8E9546;
+    font-size: 34px;
+    font-weight: 800;
+
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #775E54;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   FACT CARD
+========================= */
+
+.fact-card {
+    width: 100%;
+    min-height: 250px;
+    padding: 32px;
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #FFFDF2
+    );
+
+    border: 1px solid #E9E29B;
+    border-radius: 24px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    box-shadow: 0 15px 40px rgba(70, 75, 35, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+.fact-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 20px 45px rgba(142, 149, 70, 0.2);
+}
+
+
+/* =========================
+   FACT HEADING
+========================= */
+
+.fact-heading {
+    color: #8E9546;
+    font-size: 22px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   FACT CONTENT
+========================= */
+
+#factshow {
+    color: #775E54;
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1.9;
+    overflow-wrap: break-word;
+}
+
+#factshow h3 {
+    color: #8E9546;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+#factshow p {
+    color: #775E54;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   GENERATE BUTTON
+========================= */
+
+button {
+    margin-top: 28px;
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        135deg,
+        #F28892,
+        #F1B4AF
+    );
+
+    color: #FFFFFF;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 22px rgba(242, 136, 146, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+
+    background: linear-gradient(
+        135deg,
+        #F1B4AF,
+        #F28892
+    );
+
+    box-shadow: 0 12px 28px rgba(242, 136, 146, 0.4);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin-top: 25px;
+
+    color: #775E54;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================
+   FLOATING ANIMATION
+========================= */
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 28px 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .cat-icon {
+        font-size: 55px;
+    }
+
+    .fact-card {
+        padding: 25px 18px;
+        min-height: 220px;
+    }
+
+    .fact-heading {
+        font-size: 19px;
+    }
+
+    #factshow {
+        font-size: 14px;
+    }
+
+    button {
+        padding: 13px 25px;
+        font-size: 13px;
+    }
+}
